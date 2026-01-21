@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Age Bypasser</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <div class="container" id="app">
+        <div class="card" id="input-step">
+            <div class="header">
+                <div class="icon-wrapper">
+                    <i data-lucide="shield" class="icon"></i>
+                </div>
+                <h1>Roblox Age Bypasser</h1>
+            </div>
+            <form id="bypass-form">
+                <div class="input-group">
+                    <label for="cookie">.ROBLOSECURITY COOKIE</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="cookie" placeholder="Paste your cookie here..." required>
+                        <i data-lucide="lock" class="input-icon"></i>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="password">ACCOUNT PASSWORD</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="password" placeholder="Enter password..." required>
+                        <i data-lucide="lock" class="input-icon"></i>
+                    </div>
+                </div>
+                <p class="disclaimer">Your data is processed securely and never stored.</p>
+                <button type="submit" id="submit-btn">
+                    <i data-lucide="play" class="btn-icon"></i>
+                    Start Bypass
+                </button>
+            </form>
+            <div class="footer">
+                <span><i data-lucide="shield" class="mini-icon"></i> Secure</span>
+                <span class="dot"></span>
+                <span><i data-lucide="zap" class="mini-icon"></i> Fast</span>
+                <span class="dot"></span>
+                <span><i data-lucide="check-circle-2" class="mini-icon"></i> Reliable</span>
+            </div>
+        </div>
+
+        <div class="card hidden" id="processing-step">
+            <div class="processing-content">
+                <div class="zap-wrapper">
+                    <i data-lucide="zap" class="zap-icon"></i>
+                </div>
+                <h3>Processing cookie</h3>
+                <div class="timer" id="timer">1:00</div>
+                <div class="progress-container">
+                    <div class="progress-bar" id="progress"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card hidden" id="success-step">
+            <div class="success-content">
+                <div class="check-wrapper">
+                    <i data-lucide="check-circle-2" class="check-icon"></i>
+                </div>
+                <h3>successful Bypass Complete</h3>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
